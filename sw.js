@@ -1,4 +1,4 @@
-const CACHE='spaarmaatje-1.2.0';
+const CACHE='spaarmaatje-1.2.1';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',event=>{
  event.waitUntil((async()=>{
